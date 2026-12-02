@@ -1,0 +1,18 @@
+# Silence: Stop Overthinking
+
+> When your mind won't stop, answer three quick taps and get one short guided exercise, 2 to 5 minutes, built for the loop you're in. Then you leave and get on with your day. iPhone app by Ahmed Abdelaal, in English and Arabic (صمت: توقف عن التفكير الزائد). App Store: https://apps.apple.com/app/id6822933392
+
+Adults who get stuck in everyday overthinking: replaying something that happened, worrying about something that might, or arguing with themselves. Silence is for a short way out, not another app to scroll.
+
+## Pages
+- [Silence: Stop Overthinking (English)](https://captain826.github.io/silence-app/): what it does, who it is for, FAQ
+- [صمت: توقف عن التفكير الزائد (العربية)](https://captain826.github.io/silence-app/ar/): نفس المحتوى بالعربية
+- [Privacy Policy](https://captain826.github.io/silence-app/privacy.html)
+- [Support](https://captain826.github.io/silence-app/support.html)
+
+## FAQ
+- Is Silence therapy? No. Silence is a self-help tool for everyday overthinking and stress. It is not professional care, not medical advice, and not for emergencies. If you're in a crisis, use your phone's emergency calling or a crisis service in your country.
+- How long does a session take? Three quick taps, then one short guided exercise of 2 to 5 minutes. Every session ends.
+- Is Silence free? Every in-the-moment session is free, along with every safety feature, Park it with a one-off return, and three skills (Settle, Unhook, Park it). Silence Plus is an optional monthly or yearly subscription that adds Thinking Time, a weekly summary of your patterns, and every skill.
+- Do I need an account or an internet connection? No account and no sign-up. Your sessions, parked loops and settings are kept on your phone, and Settings → Delete everything removes them.
+- Does it work in Arabic? Yes. Silence works in English and Arabic, where it is called «صمت».
