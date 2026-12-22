@@ -2,7 +2,7 @@
 
 > When your mind won't stop, answer three quick taps and get one short guided exercise, 2 to 5 minutes, built for the loop you're in. Then you leave and get on with your day. iPhone app by Ahmed Abdelaal, in English and Arabic (صمت: توقف عن التفكير الزائد). App Store: https://apps.apple.com/app/id6822933392?ppid=ee9892dd-0b19-47fe-b744-2027b7afc5d7
 
-Adults who get stuck in everyday overthinking: replaying something that happened, worrying about something that might, or arguing with themselves. Silence is for a short way out, not another app to scroll.
+Adults who get stuck in everyday overthinking: replaying something that happened, worrying about something that might, or arguing with themselves. Silence offers a short guided exercise.
 
 ## Pages
 - [Silence: Stop Overthinking (English)](https://captain826.github.io/silence-app/): what it does, who it is for, FAQ
@@ -14,24 +14,18 @@ Adults who get stuck in everyday overthinking: replaying something that happened
 - [أسئلة وأجوبة](https://captain826.github.io/silence-app/ar/faq.html)
 
 ## FAQ
-- Is Silence therapy? No. Silence is a self-help tool for everyday overthinking and stress. It is not professional care, not medical advice, and not for emergencies. If you're in a crisis, use your phone's emergency calling or a crisis service in your country.
 - How long does a session take? Three quick taps, then one short guided exercise of 2 to 5 minutes. Every session ends.
-- Is Silence free? Every in-the-moment session is free, along with every safety feature, Park it with a one-off return, and three skills (Settle, Unhook, Park it). Silence Plus is an optional monthly or yearly subscription that adds Thinking Time, a weekly summary of your patterns, and every skill.
+- Is Silence free? Every in-the-moment session is free, along with Park it with a one-off return, and three skills (Settle, Unhook, Park it). Silence Plus is an optional monthly or yearly subscription that adds Thinking Time, a weekly summary of your patterns, and every skill.
 - Do I need an account or an internet connection? No account and no sign-up. Your sessions, parked loops and settings are kept on your phone, and Settings → Delete everything removes them.
 - Does it work in Arabic? Yes. Silence works in English and Arabic, where it is called «صمت».
 - How do I stop overthinking? Arguing with a thought usually feeds it. What tends to help is a short, bounded step: name what the loop is about, decide whether anything useful can be done now, then either take one small action or set the thought aside until a set time. Silence turns that into three taps and one 2–5 minute exercise.
 - Why do I overthink everything? Overthinking often comes from trying to feel certain or in control: the mind replays the past or rehearses the future looking for an answer it can't get. It's common and it isn't a character flaw.
 - What helps overthinking at night? Before bed, park the worry: write down what it's about and when you'll deal with it, so it has an appointment. If you're too wound up to think, slow breathing and attention to your senses first. Silence's Park it and Settle exercises do exactly this.
-- Is overthinking a mental illness? Overthinking on its own is not a diagnosis; most people do it sometimes. Repetitive negative thinking can be part of anxiety or depression, so if it is affecting your sleep, work or relationships, talk to a doctor or mental-health professional. Silence is a self-help tool, not treatment.
-- Is overthinking the same as anxiety? Not exactly. Overthinking is a thinking habit (replaying, worrying, analysing); anxiety is a broader state that can include it. Only a professional can tell you whether what you feel is an anxiety condition.
-- Can overthinking cause headaches? Stress and poor sleep can contribute to tension headaches, and long periods of overthinking often come with both. Frequent or severe headaches should be checked by a doctor.
 - How do I stop thinking about someone? Trying not to think about someone tends to make the thought come back. It usually works better to notice the thought, label it ('there's the replay again') and return to what you were doing — the idea behind Silence's Unhook exercise.
-- How do I stop replaying the past? Replaying asks 'why' and never finishes. Switching to 'how' — what exactly happened, step by step, and what you'd do next time — gives the mind a way to close the loop. Silence calls this Get concrete.
-- How do I stop worrying about the future? Split it: if there's something you can do now, do one small step; if not, give the worry a set time later instead of carrying it all day. That's how Silence's One Step and Park it work.
+- How do I stop replaying the past? Replaying asks 'why' and never finishes. Switch to 'how': what exactly happened, step by step, and what would you do next time? Silence calls this Get concrete.
+- How do I stop worrying about the future? Split it: if there's something you can do now, do one small step; if not, give the worry a set time later. That's how Silence's One Step and Park it work.
 - What is rumination? Rumination is going over the same negative thoughts again and again without reaching a solution, usually about the past or about yourself.
 - Is overthinking ever useful? Thinking helps when it leads to a decision or an action. It stops helping when you go round the same loop without new information. Silence is built around that line.
 - What is Silence? An iPhone app for everyday overthinking: three quick taps (what the loop is about, how loud it is, whether you can do something now), then one short guided exercise of 2 to 5 minutes, then you leave. In English and Arabic (صمت).
-- Is Silence therapy? No. Silence is a self-help tool for everyday overthinking and stress. It is not professional care, not medical advice and not for emergencies.
-- Is Silence free? Every in-the-moment session is free, along with every safety feature, Park it with a one-off return and three skills. Silence Plus is an optional subscription that adds Thinking Time, a weekly summary and every skill.
+- Is Silence free? Every in-the-moment session is free, along with Park it with a one-off return and three skills. Silence Plus is an optional subscription that adds Thinking Time, a weekly summary and every skill.
 - Does Silence collect my data? No account, no servers, no analytics and no ads. What you enter stays on your phone, and Settings → Delete everything removes it.
-- What if I'm in crisis? Use your phone's emergency calling or a crisis service in your country. Silence is not for emergencies.
